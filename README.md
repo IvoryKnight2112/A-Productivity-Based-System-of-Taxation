@@ -7,7 +7,7 @@ The book challenges conventional approaches to business taxation and explores an
 
 The work proposes a productivity incentive tax as an alternative to conventional business taxation, alongside the complementary approach of proposed by Henry George to land taxation.
 
-The objective is to develop a taxation system that rewards productive activity rather than simply taxing economic outcomes.
+The objective is not to prescribe how firms must produce, invest, or distribute their resources. It is to establish a taxation system that rewards demonstrated productive success through a return that most closely represents the economic interests of the population.
 
 The current edition is available below:
 Download the book (PDF)
